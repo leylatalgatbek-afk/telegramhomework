@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+      }
+      .container {
+        min-height: 40vh;
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+      }
+      .chats {
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        background-color: rgb(36, 34, 34);
+        width: 450px;
+        height: 800px;
+        gap: 15px;
+        padding: 10px;
+      }
+      .top {
+        display: flex;
+        justify-content: flex-start;
+        width: 450px;
+        height: 150px;
+      }
+      .img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .span {
+        color: white;
+        margin-left: 10px;
+      }
+      .time1 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 290px;
+      }
+      .time2 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 96px;
+      }
+      .time3 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 166px;
+      }
+      .time4 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 152px;
+      }
+      .time5 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 175px;
+      }
+      .time6 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 205px;
+      }
+      .time7 {
+        color: rgba(255, 255, 255, 0.285);
+        margin-left: 194px;
+      }
+      .archive {
+        display: flex;
+        text-align: start;
+      }
+      .amina {
+        display: flex;
+        text-align: start;
+        background-color: rgba(14, 14, 14, 0.632);
+      }
+      .изб {
+        display: flex;
+        text-align: start;
+      }
+      .webclass {
+        display: flex;
+        text-align: start;
+      }
+      .webTaverna {
+        display: flex;
+        text-align: start;
+      }
+      .страница {
+        display: flex;
+        text-align: start;
+      }
+      .save {
+        display: flex;
+        text-align: start;
+      }
+      .math {
+        display: flex;
+        text-align: start;
+      }
+      .container2 {
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        min-height: 100vh;
+      }
+      .photo {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .photomath {
+        width: 200px;
+        height: 300px;
+        border-radius: 5px;
+      }
+      .texxt {
+        color: white;
+        text-align: start;
+      }
+      .texxt2 {
+        color: rgba(255, 255, 255, 0.385);
+      }
+      .fon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        width: 890px;
+        height: 530px;
+        min-height: 100vh;
+        position: absolute;
+        top: 10px;
+      }
+      .icon {
+        width: 90px;
+        height: 60px;
+      }
+      .button {
+        border-radius: 20px;
+        background-color: rgba(240, 248, 255, 0.297);
+        width: 130px;
+        height: 20px;
+      }
+      .inchat {
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        text-align: start;
+        flex-direction: column;
+        position: absolute;
+        left: 500px;
+        top: 40px;
+        gap: 5px;
+      }
+      .photo1 {
+        width: 150px;
+        height: 60px;
+        display: flex;
+        justify-content: end;
+        align-items: end;
+      }
+      .call {
+        background-color: rgb(41, 37, 37);
+        flex-direction: row;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        width: 890px;
+        height: 60px;
+        gap: 10px;
+        position: absolute;
+        top: 9px;
+        z-index: 5;
+      }
+      .photo1 {
+        margin-left: 750px;
+      }
+      .next-1 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 290px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(128, 0, 128, 0.76);
+      }
+      .next0 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 260px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(44, 41, 44, 0.76);
+      }
+      .next {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 200px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(128, 0, 128, 0.76);
+      }
+      .next2 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 280px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(44, 41, 44, 0.76);
+      }
+      .next3 {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 230px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(128, 0, 128, 0.76);
+      }
+      .cones {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        text-align: start;
+        width: 160px;
+        height: 60px;
+        border-radius: 10px;
+        background-color: rgba(128, 0, 128, 0.76);
+      }
+      .asty {
+        display: flex;
+        flex-direction: row;
+        background-color: rgb(32, 31, 31);
+        height: 59px;
+        width: 890px;
+        position: absolute;
+        left: -22px;
+        bottom: -65px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="chats">
+        <img class="top" src="photo_2025-09-10_21-55-26.jpg" />
+        <div class="archive">
+          <img class="img" src="archive.jpg" />
+          <span class="span"><b>Архив</b><br />КаусарМММ SAQ казакша...</span>
+        </div>
+        <div class="amina">
+          <img class="img" src="photo_2025-09-10_21-58-04.jpg" />
+          <span class="span"><b>Амина Ж</b><br />хорошо</span>
+          <p class="time1">20:51</p>
+        </div>
+        <div class="изб">
+          <img class="img" src="избранное.jpg" />
+          <span class="span"
+            ><b>Избранное</b><br />кулактан кырып бойды алар Жаксы...</span
+          >
+          <p class="time2">20:49</p>
+        </div>
+        <div class="webclass">
+          <img class="img" src="2f.jpg" />
+          <span class="span"
+            ><b>2F1 WEB 25/26</b><br /># General Home works<br />Zhansaya:Видеосообщение</span
+          >
+          <p class="time3">20:11</p>
+        </div>
+        <div class="webTaverna">
+          <img class="img" src="photo_2025-09-11_04-28-36.jpg" />
+          <span class="span">
+            <b>WebTaverna/JS,CSS,HTML</b><br />градиентно подчеркивание...</span
+          >
+          <p class="time4">18:06</p>
+        </div>
+        <div class="страница">
+          <img class="img" src="photo_2025-09-11_04-28-44.jpg" />
+          <span class="span"
+            ><b>Веб-страница</b><br />Что такое всплытие в JS?</span
+          >
+          <p class="time5">16:06</p>
+        </div>
+        <div class="save">
+          <img class="img" src="photo_2025-09-11_04-28-52.jpg" />
+          <span class="span"
+            ><b>Save As Bot-скачать</b><br />original sound</span
+          >
+          <p class="time6">14:31</p>
+        </div>
+        <div class="math">
+          <img class="img" src="nu.jpg" />
+          <span class="span"
+            ><b>Нуртылеу агай Math</b><br />голосовой сообщение</span
+          >
+          <p class="time7">12:09</p>
+        </div>
+      </div>
+    </div>
+    <div class="container2">
+      <div class="call">
+        <img class="photo" src="photo_2025-09-10_21-58-04.jpg" />
+        <p class="texxt"><b>Амина Ж</b><br />был(а)</p>
+        <img class="photo1" src="tg.jpg" />
+      </div>
+      <img
+        class="fon"
+        src="1640829058_1-abrakadabra-fun-p-zadnii-fon-dlya-telegramma-1.jpg"
+      />
+      <div class="inchat">
+        <button class="button">september 12</button>
+        <div class="next-1">
+          <img class="photo" src="zyma.jpg" />
+          <p class="texxt">Амина матем ыстедын ба</p>
+          <p class="texxt2">17:07</p>
+        </div>
+        <div class="next0">
+          <img class="photo" src="photo_2025-09-10_21-58-04.jpg" />
+          <p class="texxt">64ден 81ге дейын бе</p>
+          <p class="texxt2">17:07</p>
+        </div>
+        <div class="next">
+          <img class="photo" src="zyma.jpg" />
+          <p class="texxt">ия матрица</p>
+          <p class="texxt2">17:08</p>
+        </div>
+        <div class="next2">
+          <img class="photo" src="photo_2025-09-10_21-58-04.jpg" />
+          <p class="texxt">жыберейын ба керек па</p>
+          <p class="texxt2">17:09</p>
+        </div>
+        <div class="next3">
+          <img class="photo" src="zyma.jpg" />
+          <p class="texxt">67ны жыбершы</p>
+          <p class="texxt2">17:09</p>
+        </div>
+        <div class="bigphoto">
+          <img class="photo" src="photo_2025-09-10_21-58-04.jpg" />
+          <img class="photomath" src="meth.jpg" />
+        </div>
+        <div class="cones">
+          <img class="photo" src="zyma.jpg" />
+          <p class="texxt">рахмет</p>
+          <p class="texxt2">17:10</p>
+        </div>
+        <div class="asty">
+          <img class="icon" src="icon1.jpg" />
+          <p class="texxt2">write a message</p>
+          <!-- <img class="icon" src="icon2.jpg" /> -->
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
